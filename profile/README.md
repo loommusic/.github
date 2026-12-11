@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/loommusic/assets/logo.png" alt="Loom Logo" width="80" height="80" />
+  <img src="https://raw.githubusercontent.com/loommusic/assets/refs/heads/main/logo.png" alt="Loom Logo" width="80" height="80" />
   <h1>Loom</h1>
   <p><strong>Free, feature-rich multi-source music player with a refined, custom-built UI — available on desktop and mobile.</strong></p>
 </div>
