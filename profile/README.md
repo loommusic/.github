@@ -24,7 +24,7 @@ Loom brings your music sources together in a single, cohesive experience. Built 
 | :--- | :--- |
 | **[`desktop`](https://github.com/loommusic/desktop)** | Native desktop client with a custom-built UI and local audio playback. |
 | **[`android`](https://github.com/loommusic/android)** | Native Android client built from scratch for mobile listening. |
-| **[`web`](https://github.com/loommusic/web)** | Web client and installable PWA with home-screen support for iOS and desktop. |
+| **[`pwa`](https://github.com/loommusic/pwa)** | Web client and installable PWA with home-screen support for iOS and desktop. |
 | **[`cli`](https://github.com/loommusic/cli)** | Lightweight terminal music client built for developers and power users. |
 | **[`server`](https://github.com/loommusic/server)** | Core API managing accounts, playlists, cross-source search, and synced lyrics. |
 | **[`assets`](https://github.com/loommusic/assets)** | Official brand assets, vector icons, and design resources. |
